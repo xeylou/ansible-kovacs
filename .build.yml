@@ -2,7 +2,7 @@ image: alpine/edge
 secrets:
   - 069213aa-97ad-4508-8c08-18dcfd93ebd8
 sources:
-  - git+ssh://git@git.sr.ht/~xeylou/ima-s8-81-infras-as-code
+  - git+ssh://git@git.sr.ht:~xeylou/ima-s8-81-infras-as-code
 tasks:
   - mirror-to-github: |
       cd ~/ima-s8-81-infras-as-code
