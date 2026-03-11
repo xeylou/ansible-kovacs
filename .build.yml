@@ -5,7 +5,8 @@ sources:
   - git+ssh://git@git.sr.ht:~xeylou/ima-s8-81-infras-as-code
 tasks:
   - mirror-to-github: |
-      cd ~/ima-s8-81-infras-as-code
+      chmod 600 ~/.ssh/id_rsa
+      cd ima-s8-81-infras-as-code
       ssh-keyscan -t rsa github.com >> ~/.ssh/known_hosts
       git remote add github git@github.com:xeylou/ansible-kovacs.git
       git push --mirror github
